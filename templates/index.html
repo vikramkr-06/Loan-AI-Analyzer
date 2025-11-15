@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Documents - Loan AI{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            
+            <!-- Page Header -->
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold text-primary">
+                    <i class="bi bi-file-earmark-text"></i> Loan Eligibility Analyzer
+                </h1>
+                <p class="lead text-muted">Upload your documents for instant AI-powered loan eligibility analysis</p>
+            </div>
+
+            <!-- Upload Card -->
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">
+                        <i class="bi bi-cloud-upload"></i> Upload Documents
+                    </h4>
+                </div>
+                <div class="card-body p-5">
+                    
+                    <!-- Upload Form -->
+                    <form action="{{ url_for('analyze') }}" method="POST" enctype="multipart/form-data" id="uploadForm">
+                        
+                        <!-- File Upload Area -->
+                        <div class="mb-4">
+                            <label for="fileInput" class="form-label fw-bold">
+                                <i class="bi bi-paperclip"></i> Select Documents (PDF or JPG)
+                            </label>
+                            <input 
+                                type="file" 
+                                class="form-control form-control-lg" 
+                                id="fileInput" 
+                                name="files" 
+                                multiple 
+                                accept=".pdf,.jpg,.jpeg,.png"
+                                required
+                            >
+                            <div class="form-text">
+                                <i class="bi bi-info-circle"></i> 
+                                Required: Aadhar, PAN, Salary Slips, Bank Statement, Form 16
+                            </div>
+                        </div>
+
+                        <!-- File Preview Area -->
+                        <div id="filePreview" class="mb-4"></div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                                <i class="bi bi-search"></i> Analyze Eligibility
+                            </button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+            <!-- Information Cards -->
+            <div class="row mt-5">
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 border-0 shadow-sm info-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-shield-check text-success" style="font-size: 2.5rem;"></i>
+                            <h5 class="mt-3">Secure</h5>
+                            <p class="text-muted small">Your documents are encrypted and safe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 border-0 shadow-sm info-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-lightning-charge text-warning" style="font-size: 2.5rem;"></i>
+                            <h5 class="mt-3">Fast</h5>
+                            <p class="text-muted small">Get results in under 2 minutes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 border-0 shadow-sm info-card">
+                        <div class="card-body text-center">
+                            <i class="bi bi-cpu text-primary" style="font-size: 2.5rem;"></i>
+                            <h5 class="mt-3">AI-Powered</h5>
+                            <p class="text-muted small">Advanced GPT-4 analysis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+// File input preview
+document.getElementById('fileInput').addEventListener('change', function(e) {
+    const filePreview = document.getElementById('filePreview');
+    const files = e.target.files;
+    
+    if (files.length > 0) {
+        let previewHTML = '<div class="alert alert-info"><strong>Selected Files:</strong><ul class="mb-0 mt-2">';
+        
+        for (let i = 0; i < files.length; i++) {
+            const fileSize = (files[i].size / 1024 / 1024).toFixed(2);
+            previewHTML += `<li><i class="bi bi-file-earmark"></i> ${files[i].name} (${fileSize} MB)</li>`;
+        }
+        
+        previewHTML += '</ul></div>';
+        filePreview.innerHTML = previewHTML;
+    } else {
+        filePreview.innerHTML = '';
+    }
+});
+
+// Form submission loading state
+document.getElementById('uploadForm').addEventListener('submit', function() {
+    const submitBtn = document.getElementById('submitBtn');
+    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Processing...';
+    submitBtn.disabled = true;
+});
+</script>
+{% endblock %}

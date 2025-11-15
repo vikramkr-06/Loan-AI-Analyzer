@@ -1,0 +1,359 @@
+{% extends "base.html" %}
+
+{% block title %}
+{% if analysis.eligibility == 'Eligible' %}
+✅ Eligible - Loan Analysis
+{% else %}
+❌ Not Eligible - Loan Analysis
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<div class="container mt-4 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            
+            {% if analysis %}
+            
+            <!-- Page Header -->
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">
+                    <i class="bi bi-clipboard-data"></i> Loan Eligibility Analysis Report
+                </h2>
+                <p class="text-muted">Application ID: <code>{{ app_id }}</code></p>
+                <p class="text-muted small">
+                    Generated on: {{ analysis.analysis_metadata.timestamp[:19] if analysis.analysis_metadata else 'N/A' }}
+                </p>
+            </div>
+            
+            <!-- Eligibility Status Card -->
+            <div class="card shadow-lg border-0 mb-4 eligibility-card {% if analysis.eligibility == 'Eligible' %}eligible{% else %}not-eligible{% endif %}">
+                <div class="card-body text-center p-5">
+                    <div class="mb-3">
+                        {% if analysis.eligibility == 'Eligible' %}
+                            <i class="bi bi-check-circle-fill text-success" style="font-size: 5rem;"></i>
+                        {% else %}
+                            <i class="bi bi-x-circle-fill text-danger" style="font-size: 5rem;"></i>
+                        {% endif %}
+                    </div>
+                    <h1 class="display-4 fw-bold mb-3 {% if analysis.eligibility == 'Eligible' %}text-success{% else %}text-danger{% endif %}">
+                        {{ analysis.eligibility }}
+                    </h1>
+                    <p class="lead mb-0">
+                        {{ analysis.eligibility_reason or 'Analysis completed successfully' }}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Key Information Grid -->
+            <div class="row mb-4">
+                <!-- Applicant Details -->
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-header {% if analysis.eligibility == 'Eligible' %}bg-success{% else %}bg-danger{% endif %} text-white">
+                            <h6 class="mb-0"><i class="bi bi-person-circle"></i> Applicant Details</h6>
+                        </div>
+                        <div class="card-body">
+                            <table class="table table-sm table-borderless mb-0">
+                                <tr>
+                                    <td class="text-muted" style="width: 40%;">Name:</td>
+                                    <td class="fw-bold">{{ analysis.applicant_name or 'Not available' }}</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Age:</td>
+                                    <td class="fw-bold">
+                                        {% if analysis.applicant_age %}
+                                            {{ analysis.applicant_age }} years
+                                        {% else %}
+                                            Not available
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Employment:</td>
+                                    <td>
+                                        <span class="badge bg-primary">
+                                            {{ analysis.employment_type or 'Unknown' }}
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">PAN:</td>
+                                    <td class="fw-bold">{{ analysis.pan_number or 'Not found' }}</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Aadhar:</td>
+                                    <td class="fw-bold">{{ analysis.aadhar_masked or 'Not found' }}</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Financial Details -->
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-header {% if analysis.eligibility == 'Eligible' %}bg-success{% else %}bg-danger{% endif %} text-white">
+                            <h6 class="mb-0"><i class="bi bi-cash-stack"></i> Financial Summary</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <small class="text-muted d-block">Gross Monthly Salary</small>
+                                <h2 class="display-6 fw-bold {% if analysis.gross_monthly_salary %}text-success{% else %}text-muted{% endif %} mb-0">
+                                    {% if analysis.gross_monthly_salary %}
+                                        ₹{{ "{:,}".format(analysis.gross_monthly_salary) }}
+                                    {% else %}
+                                        <small class="text-muted">Not calculated</small>
+                                    {% endif %}
+                                </h2>
+                            </div>
+                            <hr>
+                            <table class="table table-sm table-borderless mb-0">
+                                <tr>
+                                    <td class="text-muted">FOIR:</td>
+                                    <td class="fw-bold">
+                                        {% if analysis.foir_percentage %}
+                                            {{ "%.2f"|format(analysis.foir_percentage) }}%
+                                            {% if analysis.foir_percentage <= 60 %}
+                                                <span class="badge bg-success ms-2">Good</span>
+                                            {% else %}
+                                                <span class="badge bg-danger ms-2">High</span>
+                                            {% endif %}
+                                        {% else %}
+                                            Not calculated
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Status:</td>
+                                    <td>
+                                        {% if analysis.eligibility == 'Eligible' %}
+                                            <span class="badge bg-success">✅ Approved for Processing</span>
+                                        {% else %}
+                                            <span class="badge bg-danger">❌ Not Approved</span>
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pending Documents (if any) -->
+            {% if analysis.pending_documents and analysis.pending_documents|length > 0 %}
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-file-earmark-x"></i> 
+                        Pending/Missing Documents 
+                        <span class="badge bg-white text-danger">{{ analysis.pending_documents|length }}</span>
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-danger mb-3">
+                        <i class="bi bi-exclamation-triangle-fill"></i> 
+                        <strong>The following mandatory documents are missing or could not be verified:</strong>
+                    </p>
+                    <div class="list-group list-group-flush">
+                        {% for doc in analysis.pending_documents %}
+                        <div class="list-group-item border-start border-danger border-3">
+                            <i class="bi bi-exclamation-circle text-danger me-2"></i>
+                            <strong>{{ doc }}</strong>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    <div class="alert alert-warning mt-3 mb-0">
+                        <i class="bi bi-lightbulb"></i> 
+                        <strong>Action Required:</strong> Please upload the above documents to proceed with loan application.
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <div class="alert alert-success mb-4">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <strong>All mandatory documents are present!</strong>
+            </div>
+            {% endif %}
+
+            <!-- Pending Forms (if any) -->
+            {% if analysis.pending_forms and analysis.pending_forms|length > 0 %}
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0">
+                        <i class="bi bi-file-earmark-text"></i> 
+                        Incomplete Forms / Missing Fields
+                        <span class="badge bg-dark">{{ analysis.pending_forms|length }}</span>
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="list-group list-group-flush">
+                        {% for form in analysis.pending_forms %}
+                        <div class="list-group-item border-start border-warning border-3">
+                            <i class="bi bi-exclamation-triangle text-warning me-2"></i>
+                            {{ form }}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Probable Queries (if any) -->
+            {% if analysis.probable_queries and analysis.probable_queries|length > 0 %}
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-question-circle"></i> 
+                        Issues & Recommendations
+                        <span class="badge bg-white text-info">{{ analysis.probable_queries|length }}</span>
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-info mb-3">
+                        <i class="bi bi-info-circle-fill"></i> 
+                        <strong>Please review the following items:</strong>
+                    </p>
+                    <div class="list-group list-group-flush">
+                        {% for query in analysis.probable_queries %}
+                        <div class="list-group-item border-start border-info border-3">
+                            <i class="bi bi-arrow-right-circle text-info me-2"></i>
+                            {{ query }}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Document Quality Issues (if any) -->
+            {% if analysis.document_quality_issues and analysis.document_quality_issues|length > 0 %}
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-secondary text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-image"></i> 
+                        Document Quality Issues
+                        <span class="badge bg-white text-dark">{{ analysis.document_quality_issues|length }}</span>
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="list-group list-group-flush">
+                        {% for issue in analysis.document_quality_issues %}
+                        <div class="list-group-item border-start border-secondary border-3">
+                            <i class="bi bi-exclamation-diamond text-secondary me-2"></i>
+                            {{ issue }}
+                        </div>
+                        {% endfor %}
+                    </div>
+                    <div class="alert alert-warning mt-3 mb-0">
+                        <i class="bi bi-lightbulb"></i> 
+                        <strong>Tip:</strong> Upload high-quality scans (300 DPI) for better results.
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Additional Notes (if any) -->
+            {% if analysis.additional_notes %}
+            <div class="alert alert-light border mb-4">
+                <h6 class="alert-heading"><i class="bi bi-sticky"></i> Additional Notes</h6>
+                <hr>
+                <p class="mb-0">{{ analysis.additional_notes }}</p>
+            </div>
+            {% endif %}
+
+            <!-- Error Information (if error occurred) -->
+            {% if analysis.error %}
+            <div class="alert alert-danger mb-4">
+                <h6 class="alert-heading">
+                    <i class="bi bi-exclamation-triangle-fill"></i> Processing Error
+                </h6>
+                <hr>
+                <p><strong>Error Type:</strong> {{ analysis.error_type or 'Unknown' }}</p>
+                <p class="mb-0"><strong>Details:</strong> {{ analysis.error_message or 'An error occurred during processing' }}</p>
+            </div>
+            {% endif %}
+
+            <!-- Final Recommendation -->
+            <div class="card border-0 shadow-lg mb-4 {% if analysis.eligibility == 'Eligible' %}bg-success{% else %}bg-danger{% endif %} text-white">
+                <div class="card-body text-center p-4">
+                    <h5 class="mb-3">
+                        <i class="bi bi-clipboard-check"></i> Final Recommendation
+                    </h5>
+                    {% if analysis.eligibility == 'Eligible' %}
+                        <p class="mb-0">
+                            ✅ The applicant <strong>meets all eligibility criteria</strong> and is recommended for loan approval. 
+                            Please proceed with further verification and documentation.
+                        </p>
+                    {% else %}
+                        <p class="mb-0">
+                            ❌ The applicant <strong>does not meet the eligibility criteria</strong> at this time. 
+                            Please review the pending documents and issues mentioned above. 
+                            The applicant may re-apply after addressing these concerns.
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Analysis Metadata -->
+            {% if analysis.analysis_metadata %}
+            <div class="card border-0 bg-light mb-4">
+                <div class="card-body">
+                    <small class="text-muted">
+                        <i class="bi bi-info-circle"></i> 
+                        Report generated by {{ analysis.analysis_metadata.model or 'AI System' }} 
+                        | Timestamp: {{ analysis.analysis_metadata.timestamp[:19] if analysis.analysis_metadata.timestamp else 'N/A' }}
+                        {% if analysis.analysis_metadata.tokens_used %}
+                        | Analysis Tokens: {{ analysis.analysis_metadata.tokens_used }}
+                        {% endif %}
+                    </small>
+                </div>
+            </div>
+            {% endif %}
+
+            {% else %}
+            
+            <!-- No Analysis Available -->
+            <div class="card shadow-lg border-0">
+                <div class="card-body text-center p-5">
+                    <i class="bi bi-file-earmark-excel text-muted" style="font-size: 5rem;"></i>
+                    <h3 class="mt-4">No Analysis Results Available</h3>
+                    <p class="text-muted">Upload documents to see analysis results.</p>
+                    <a href="{{ url_for('index') }}" class="btn btn-primary mt-3">
+                        <i class="bi bi-upload"></i> Upload Documents
+                    </a>
+                </div>
+            </div>
+
+            {% endif %}
+
+            <!-- Action Buttons -->
+            <div class="text-center mt-4 mb-5">
+                <a href="{{ url_for('index') }}" class="btn btn-primary btn-lg me-2">
+                    <i class="bi bi-plus-circle"></i> New Application
+                </a>
+                <a href="{{ url_for('dashboard') }}" class="btn btn-outline-primary btn-lg me-2">
+                    <i class="bi bi-speedometer2"></i> View Dashboard
+                </a>
+                <button onclick="window.print()" class="btn btn-outline-secondary btn-lg">
+                    <i class="bi bi-printer"></i> Print Report
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<style>
+/* Print-specific styles */
+@media print {
+    .btn, .navbar, footer {
+        display: none !important;
+    }
+    .card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+</style>
+{% endblock %}

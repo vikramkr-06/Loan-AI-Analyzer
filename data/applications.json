@@ -1,0 +1,72 @@
+[
+  {
+    "application_id": "20251031_153236",
+    "timestamp": "2025-10-31T15:33:52.304275",
+    "applicant_name": "Umakant Shah",
+    "eligibility": "Not Eligible",
+    "employment_type": "Salaried",
+    "gross_monthly_salary": 136743,
+    "foir_percentage": null,
+    "files_uploaded": 8,
+    "result_file": "uploads/applications\\app_20251031_153236.json",
+    "text_file": "uploads\\extracted_text_20251031_153236.txt",
+    "ocr_engine": "Tesseract-OCR"
+  },
+  {
+    "application_id": "20251031_153452",
+    "timestamp": "2025-10-31T15:36:26.668117",
+    "applicant_name": "Umakant Khemchandbhai Shah",
+    "eligibility": "Not Eligible",
+    "employment_type": "Salaried",
+    "gross_monthly_salary": 115829,
+    "foir_percentage": null,
+    "files_uploaded": 19,
+    "result_file": "uploads/applications\\app_20251031_153452.json",
+    "text_file": "uploads\\extracted_text_20251031_153452.txt",
+    "ocr_engine": "Tesseract-OCR"
+  },
+  {
+    "application_id": "20251101_180349",
+    "timestamp": "2025-11-01T18:04:10.726184",
+    "applicant_name": null,
+    "eligibility": "Not Eligible",
+    "files_uploaded": 4,
+    "result_file": "uploads/applications\\app_20251101_180349.json",
+    "text_file": "uploads\\extracted_text_20251101_180349.txt",
+    "status": "failed",
+    "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+  },
+  {
+    "application_id": "20251101_181404",
+    "timestamp": "2025-11-01T18:14:48.150473",
+    "applicant_name": null,
+    "eligibility": "Not Eligible",
+    "files_uploaded": 6,
+    "result_file": "uploads/applications\\app_20251101_181404.json",
+    "text_file": "uploads\\extracted_text_20251101_181404.txt",
+    "status": "failed",
+    "error": "Error code: 404 - {'error': {'message': 'The model `gpt-4-turbo-preview` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}"
+  },
+  {
+    "application_id": "20251101_181823",
+    "timestamp": "2025-11-01T18:19:13.066133",
+    "applicant_name": null,
+    "eligibility": "Not Eligible",
+    "files_uploaded": 6,
+    "result_file": "uploads/applications\\app_20251101_181823.json",
+    "text_file": "uploads\\extracted_text_20251101_181823.txt",
+    "status": "failed",
+    "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+  },
+  {
+    "application_id": "20251101_182117",
+    "timestamp": "2025-11-01T18:21:53.694110",
+    "applicant_name": null,
+    "eligibility": "Not Eligible",
+    "files_uploaded": 5,
+    "result_file": "uploads/applications\\app_20251101_182117.json",
+    "text_file": "uploads\\extracted_text_20251101_182117.txt",
+    "status": "failed",
+    "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+  }
+]

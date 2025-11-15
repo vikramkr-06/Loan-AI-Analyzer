@@ -1,0 +1,676 @@
+======================================================================
+LOAN APPLICATION - EXTRACTED TEXT
+Date: 2025-11-01 18:19:03
+Files: 6
+======================================================================
+
+
+======================================================================
+📁 FILE: FORM16_PARTB_2022-23_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+Lp TDS
+
+TRACES
+
+Centralized Processing Cell
+
+TDS Reconciliation Analysis and Correction Enabling System
+
+ene re
+Government of India
+Income Tax Department
+
+FORM NO.
+
+16
+
+PART B
+
+Certificate under section 203 of the Income-tax Act, 1961 for tax deducted at source on salary paid to an employee under section 192 or pension/interest income
+of specified senior citizen under section 194P
+
+Certificate No.
+
+SFHLIZA
+
+Last updated on 01-Jun-2022
+
+Name and address of the Employer/Specified Bank
+
+Name and address of the Employee/Specified senior citizen
+
+TLPL INTEGRATED SHIPPING SERVICES PRIVATE LIMITED
+7TH FLOOR, OM TOWERS, 32 CHOWRANGEE ROAD,
+KOLKATTA - 700071
+
+UMAKANT KHEMCHANDBHAI SHAH
+601-3817, G.H.BOARD, OPP-POLICE STATION, NEW-
+
+Maharashtra :
+4(91)33-40147105 BAPUNAGAR - 380024 Gujarat
+saikat@twerp.net
+PAN of the Deductor TAN of the Deductor PAN of the Employee/Specified senior citizen
+AAHCT0921F CALT09299D BFKPS4523J
+CIT (TDS) Assessment Year Period with the Employer
+From To
+The Commissioner of Income Tax (TDS) 022-2
+7th Floor, Middleton Row Kolkata - 700071 022-23 01-Apr-2021 31-Mar-2022
+Annexure - I
+Details of Salary Paid and any other income and tax deducted
+Whether opting for taxation u/s 11SBAC No
+1. Gross Salary Rs. Rs.
+(a) | Salary as per provisions contained in section 17(1) 1217829.00
+Value of perquisites under section 17(2) (as per Form No. 12BA,
+(b) . 0.00
+wherever applicable)
+(c) Profits in lieu of salary under section 17(3) (as per Form No. 0.00
+12BA, wherever applicable) i
+(d) | Total 1217829.00
+(e) | Reported total amount of salary recetved from other employer(s) 0.00
+2. Less: Allowances to the extent exempt under section 10
+(a) | Travel concession or assistance under section 10(5) 0.00
+(b) | Death-cum-retirement gratuity under section 10(10) 0.00
+(c) | Commuted value of pension under section 10(10A) 0.00
+(a) Cash equivalent of leave salary encashment under section 10 0.00
+(10AA) .
+(e) | House rent allowance under section 10(13A) 180000.00
+
+Page 1 of 3
+
+==================================================
+📄 PAGE 2
+==================================================
+
+Certificate Number: SFHLIZA
+
+TAN of Employer: CALT09299D
+
+PAN of Employee: BFKPS4523J
+
+Assessment Year: 2022-23
+
+Amount of any other exemption under section 10
+[Note: Break-up to be prepared by employer and issued to the
+
+A) employee, where applicable, before furnishing of Part B to the
+employee]
+
+(g) | Total amount of any other exemption under section 10 0.00
+Total amount of exemption claimed under section 10
+
+h 180000.00
+
+(h) [2(a)+2(b)+2(c)+2(d)+2(e)+2(g)]
+Total amount of salary received from current employer
+
+3. 1037829.00
+[1(d)-2(h)]
+
+4. Less: Deductions under section 16
+
+(a) | Standard deduction under section 16(ia) $0000.00
+
+(b) | Entertainment allowance under section 16(ii) 0.00
+
+(c) | Tax on employment under section 1 6(iii) 2400.00
+
+5. Total amount of deductions under section 16 [4(a)+4(b)+4(c)] 52400.00
+
+6. Income chargeable under the head "Salaries" [(3+1(e)-5] 985429.00
+
+7. Add: Any other income reported by the employee under as per section 192 (2B)
+
+(a) Income (or admissible loss) from house property reported by 0.00
+employee offered for TDS .
+
+(b) | Income under the head Other Sources offered for TDS 0.00
+
+g Total amount of other income reported by the employee 0.00
+
+[7(a)+7(b)]
+
+9. Gross total income (6+8) 985429.00
+
+10. Deductions under Chapter VI-A Gross Amount Deductible Amount
+Deduction in respect of life insurance premia, contributions to
+
+(a) provident fund etc. under section 80C 150000.00 150000.00
+Deduction in respect of contribution to certain pension funds
+
+(b) | under section 80CCC 0.00 0.00
+Deduction in respect of contribution by taxpayer to pension
+
+(c) | scheme under section 80CCD (1) 0.00 0.00
+
+(d) | Total deduction under section 80C, 80CCC and 80CCD(1) 150000.00 150000.00
+Deductions in respect of amount paid/deposited to notified
+
+(e) pension scheme under section 80CCD (1B) 0.00 0.00
+
+Page 2 of 3
+
+==================================================
+📄 PAGE 3
+==================================================
+
+Certificate Number: SFHLIZA
+
+TAN of Employer: CALT09299D
+
+PAN of Employee: BFKPS4523J
+
+Assessment Year: 2022-23
+
+Deduction in respect of contribution by Employer to pension
+(f) | scheme under section 80CCD (2) 0.00 0.00
+(2) Deduction in respect of health insurance premia under section 0.00 0.00
+80D
+Deduction in respect of interest on loan taken for higher
+(h) | education under section 80E 0.00 0.00
+Gross Qualifying Deductible
+Amount Amount Amount
+(i) Total Deduction mn respect of donations to certain funds, 0.00 0.00 0.00
+charitable institutions, etc. under section 80G
+. Deduction in respect of interest on deposits in savings account
+0) under section 80TTA 0.00 0.00 0.00
+Amount Deductible under any other provision (s) of Chapter VI-A
+(k) [Note: Break-up to be prepared by employer and issued to the
+employee, where applicable , before furnishing of Part B to the
+employee]
+Total of amount deductible under any other provision(s) of
+(1) Chapter VIA 0.00 0.00 0.00
+ul Aggregate of deductible amount under Chapter VI-A 150000.00
+. [10(d)+10(e)+10(£)+10(g)+10(h)+10(4)+10G)+10(1)] .
+12. Total taxable income (9-11) 835429.00
+13. Tax on total income 79586.00
+14. Rebate under section 87A, if applicable 0.00
+15. Surcharge, wherever applicable 0.00
+16. Health and education cess 3184.00
+17. Tax payable (13+15+16-14) 82770.00
+18. Less: Relief under section 89 (attach details) 0.00
+19. Net tax payable (17-18) 82770.00
+
+Verification
+
+I, SAIKAT DUTTA, son/daughter of GOPAL KRISHNA DUTTA .Working in the capacity of MANAGER (Designation) do hereby
+
+certify that the information given above is true, complete and correct and is based on the books of account, documents, TDS statements,
+and other available records.
+
+Place KOLKATA (Signature of person responsible for deduction of tax)
+Date 13-Jun-2022 Full SAIKAT DUTTA
+Name:
+
+Page 3 of 3
+
+Signature Not Verified
+Digitally signed by SAIKAT
+DUTTA |
+
+Date: 2022.06,13 17:41:08
+IST 2
+
+
+
+======================================================================
+📁 FILE: umakant_aadhar_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+Alea U2Sl2
+Government of India
+
+eu2ecla (ALlre waiter ulds2et
+
+Unique Identification Authority of India
+
+ese $4 2iven/ Enrolment No.: 0124/11503/04774
+
+To
+
+6 Gusia vinecoud
+
+Shah Umakant Khemchandbhai
+S/O Kemchandbhai
+
+601-3817,
+
+G.H.BOARD,
+
+OPP.POLICE STATION, NEW
+BAPUNAGAR,
+
+VTC: Ahmadabad City, District:
+Ahmadabad,
+
+State: Gujarat,
+
+PIN Code: 380024,
+
+Mobile: 9824273480
+
+AHL2L ULUL2 ciGl2 / Your Aadhaar No. :
+
+Aadhaar no. issued: 03/03/2012
+
+4076 9356 4331
+
+VID : 9101 0914 7175 3128
+HAL Veele, Hts wart
+
+26 Gausia viaeicoud
+
+Shah Umakant Khemchandbhai
+vou adtui/DOB: 16/01/1981
+
+yeu! MALE
+
+WALA BW Blaweil yrtel B, use Weal You clzluieil os.
+def, GUA Hid USA AAletaloe, WHIEASL Weldl SyAIr
+ASPANSALSea ASUAYA ae] Bella: UA Y ad Ms.
+
+Aadhaar is proof of identity, not of citizenship
+
+or date of birth. It should be used with verification (online
+authentication, or scanning of QR code / offline XML).
+
+wea aaa
+Government of India
+
+4076 9356 4331
+HULVL BUerez, Wis~l wot
+
+AADHAAR
+
+Hcl / INFORMATION
+
+MH ALLA AW Wlavdedl Yl &, Aue & woudlwell ot]. wou
+ALE WULELLA AGA HIS GIA WAL S*UAG yi Gedftad, wou
+ALM MLL EAALAWoLL UAL IAL ALLA HULSchl U2 LUA B.
+
+EL ALLL Urtefl USLUVM Y. ALS. SLA. ALS. gla 4S UALS!LS2EL
+Beyorll get WMeiaiget WHS gi2i Weal Ba deiet wlaf ur
+Guyer, WALLA WAAL WLM SYA Beoi2 WLeBaietefl GuAlar
+S21 AIL wwwuidai.gov.in U2 Gude Yea SyrAlr Sls sz
+WLadatetell Qual Sle SyAl2 Sls Beil irra] ww.
+
+BWIA Aetoy Wal Yad B.
+
+Wel HI ofleeflefl aiglyell 2 10 av uel wlan Wel UetLH LA
+UNA WLLL LAc1AK] ALMA WUS2 Ac V1 Sa,
+
+WLLL del (Alay Usial Wa o1-U2s121 ale /AdiAlA Unde
+Anaamiyes 529.
+
+WLALALL AHIR MLS oy al SAG wis] Wuse UW).
+WIL ACAlell 41¢ AGL Ue mAadhaar Ay SiGeials $2.
+
+VI LELLA/OLLAA (2 sell. Guar ot Sel uid Yratt Ylet lle Seal Hle
+MLLLe oder SAUNA ouealA (2 suefl y(aeitetl Guar sal.
+
+Weed lefl Aad aula Anaar le oudel B.
+
+Aadhaar is proof of identity, not of citizenship or date of birth (DOB). DOB
+is based on information supported by proof of DOB document specified in
+regulations, submitted by Aadhaar number holder.
+
+This Aadhaar letter should be verified through either online
+authentication by UIDAI-appointed authentication agency or QR code
+scanning using mAadhaar or Aadhaar QR Scanner app available in
+app stores or using secure QR code reader app available on
+www.uidai.gov.in.
+
+Aadhaar is unique and secure.
+
+Documents to support identity and address should be updated in
+Aadhaar after every 10 years from date of enrolment for Aadhaar.
+
+Aadhaar helps you avail of various Government and Non-
+Government benefits/services.
+
+Keep your mobile number and email id updated in Aadhaar.
+Download mAadhaar app to avail of Aadhaar services.
+
+Use the feature of Lock/Unlock Aadhaar/biometrics to ensure
+security when not using Aadhaar/biometrics.
+
+Entities seeking Aadhaar are obligated to seek consent.
+
+GRAMMARS RAMHWEUASeeC
+WniquelidentificationsAuthority-ofFindia
+
+wee |
+S/O B rigs , g09-3L40, TEAR, she yfera
+SIRI - 380024
+
+& Address:
+
+=S/O Kemchandbhai , 601-3817,
+9G.H.BOARD, OPP.POLICE STATION, NEW
+®BAPUNAGAR, Ahmadabad City, DIST:
+Ahmadabad,
+
+BGujarat - 380024
+
+4076 9356 4331
+
+ESQ help@uidai-.gov.in | > www.uidai-gov.in
+
+
+
+======================================================================
+📁 FILE: BT_WITH_ADRESS_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+CJ kotak Kotak Mahindra Bank
+
+Date: 03-10-2025
+To,
+
+Shah Umakant Khemchandbhai
+
+601-3817, G.H.Board, Opp.Polic E Station, New
+Bapunagar Ahmadabad City
+
+Ahmedabad - 380024
+
+Gujarat - India
+
+Mob. No. :9824273480
+
+Phone No. :0
+
+Dear Sir,
+
+Thank you for submitting your property documents related to Kotak (HF-39152983).
+We confirm that we have received the following documents from you, for the property/properties with the
+below address/addresses.
+
+Property 1: Flat No.C/304, 3rd, BLOCK C, GERMAN GREEN CITY, NR. INDIRA BRIDGE, OPP.
+APOLLO HOSPITAL,, BHAT, GANDHINAGAR, GUJ, AHD, 382428.
+
+Ag for Sale - Reg Original | 26/05/2022 | Deed no. 22979 With RR
+
+Reg. Sale Deed of Deed no. 872 in fvr of UMAKANT
+Borrower Original 07/01/2025 SHAH
+
+._| No Due of Previous Bank 28/07/2022 | project noc tata
+__| Reg. Receipt of Borrower 07/01/2025 | RR of deed no. 872
+
+a 2 RECEIPT WITHOUT REVENUE
+5. OCR of Borrower 1 16/04/2021 STAMP
+
+You can be rest assured that your precious documents are safe with us.
+
+Please note that upon closure of the captioned loan, your unused Post Dated Cheques (PDCs) will be
+cancelled and destroyed, except if these PDCs are intended for combined repayment for multiple loans.
+Warm regards
+
+Team Kotak Mahindra Bank
+
+A
+ye (Satellite Br.
+me ( Mhimedabad )5=
+2 380015
+°
+
+=
+
+B)
+‘
+
+Kotak Mahindra Bank Ltd.
+
+CIN: L65110MH1985PLCO38137 This is a Canfidensial.document.
+9th Floor, A Wing, Vivan Square, 27 BKC, C 27, G Block,
+
+Satellite Road, Suryapooja, Bandra Kurla Complex,
+
+Block B, Sattelite, Anmedabas, Bandra (E), Mumbai 400051,
+
+Gujarat - 380 015. www.kotak.com Maharashtra, India.
+
+
+
+======================================================================
+📁 FILE: new_pan_card_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+'  Seanned with :
+: J CamScanner :
+
+
+
+======================================================================
+📁 FILE: SALARY_SLIP_-_May2025_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+a
+=
+fr e S h I p E-ship Global Logistics India Pvt Ltd
+GLOBAL LOGISTICS
+
+No.309/310, 1St Floor Bilal Towers,Linghi Chetty Street,Parrys.Chennai — 600 001.
+
+Salary slip for the month of : May-25 Designation : Branch Manager
+EMPLOYEE NO : E-066 DATE OF JOINING : 19-11-2023
+NAME : Umakant Shah UAN NO: : 100235237398
+DAYS PAID : 31 BANK A/C NO : 50100520026017
+DATE OF SALARY 31-05-2025 PAYMENT MODE : NEFT
+EARNINGS
+BASIC TT 71284.50/TDS- 1928
+HRA 21884 ASP
+ISPECIALALW. | | 897.05/PT
+[CONVEYANCE ALW. [| | COOOJSALARYADV. TT
+LTAALW. TT OOLOAN
+IMEDICALALW. TT OO
+TRAVELIALW. TT 7000.00
+NET PAY :
+
+*** COMPUTER GENERATED SALARY SLIP ***
+
+AMOUNT RS.
+11020.00
+1800.00
+0.00
+0.00
+0.00
+
+12820.00
+
+136743.00
+
+
+
+======================================================================
+📁 FILE: FORM_16_2023-24_1_20251101_181823.pdf
+======================================================================
+
+==================================================
+📄 PAGE 1
+==================================================
+
+TDS
+
+Centralized Processing Cell
+
+TRACES
+
+TDS Reconciliation Analysis and Correction Enabling System
+
+\ eso re
+f Government of India
+Income Tax Department
+
+FORM NO. 16
+
+[See rule 31(1)(a)]
+
+PART A
+
+Certificate under Section 203 of the Income-tax Act, 1961 for tax deducted at source on salary paid to an employee under section 192 or pension/interest income
+of specified senior citizen under section 194P
+
+Certificate No. SNXJPCA Last updated on 02-Jun-2023
+
+Name and address of the Employer/Specified Bank Name and address of the Employee/Specified senior citizen
+
+TLPL INTEGRATED SHIPPING SERVICES PRIVATE LIMITED
+GROUND FLOOR, GEETMALA BUILDING, NEXT TO SHAH INDU
+
+ESTATE, UMAKANT KHEMCHANDBHAI SHAH
+GOVANDI (E), MUMBAI - 400088 601-3817, G-H.BOARD, OPP-POLICE STATION, NEW-
+Maharashtra BAPUNAGAR - 380024 Gujarat
+
++(91)22-67895672
+cpmgr@tmc.co.in
+
+PAN of the Employee Reference No. provided by the
+PAN of the Deductor TAN of the Deductor Employee/Specified senior |Employer/Pension Payment order no. provided
+citizen by the Employer (if available)
+AAHCT0921F CALT09299D BFKPS4523J
+CIT (TDS) Assessment Year Period with the Employer
+From To
+The Commissioner of Income Tax (TDS) 2023-24
+7th Floor, Middleton Row Kolkata - 700071 - OL-Apr-2022 31-Mar-2023
+
+Summary of amount paid/credited and tax deducted at source thereon in respect of the employee
+
+Receipt Numbers of original . .
+Quarter(s) quarterly statements of TDS Amount paid/credited Amount of tax deducted Amount of tax a ‘remitted
+u under sub-section (3) of untp (Rs.) °
+Section 200
+
+Ql QUZHMJYB 318009.00 19309.00 19309.00
+
+Q2 QVDZPABE 377009.00 22671.00 22671.00
+
+Q3 QVFCDATD 318009.00 22671.00 22671.00
+
+Q4 QVJPCVCC 318009.00 22655.00 22655.00
+Total (Rs.) 1331036.00 87306.00 87306.00
+
+I. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK ADJUSTMENT
+(The deductor to provide payment wise details of tax deducted and deposited with respect to the deductee)
+
+Book Identification Number (BIN)
+Tax Deposited in respect of the
+SI. No. aoneel Receipt Numbers of Form| DDO serial number in Form no. Date ane y) cher ns es
+(Rs.) No. 24G 24G ( yyy. wan Horm no.
+Total (Rs.)
+II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN
+(The deductor to provide payment wise details of tax deducted and deposited with respect to the deductee)
+Tax Deposited in respect of the Challan Identification Number (CIN)
+SI. No. deductee
+(Rs.) BSR Code of the Bank Date on which Tax deposited | Challan Serial Number | Status of matching with
+Branch (dd/mm/yyyy) OLTAS*
+1 4476.00 0510308 05-05-2022 49573 F
+2 7276.00 0510080 07-06-2022 49272 F
+3 7557.00 0510080 06-07-2022 44829 F
+4 7557.00 0510080 05-08-2022 38116 F
+
+Page 1 of 2
+
+==================================================
+📄 PAGE 2
+==================================================
+
+Certificate Number: SNXJPCA
+
+TAN of Employer: CALT09299D PAN of Employee: BFKPS4523J Assessment Year: 2023-24
+
+Tax Deposited in respect of the Challan Identification Number (CIN)
+SI. No. deductee
+(Rs.) BSR Code of the Bank Date on which Tax deposited | Challan Serial Number | Status of matching with
+Branch (dd/mm/yyyy) OLTAS*
+5 7557.00 0510080 07-09-2022 76410 F
+6 7557.00 0510080 06-10-2022 55045 F
+7 7557.00 0510308 01-11-2022 32847 F
+8 7557.00 0510080 06-12-2022 84574 F
+9 7557.00 0510308 30-12-2022 74965 F
+10 7557.00 0510308 07-02-2023 88228 F
+11 7557.00 0510011 06-03-2023 35779 F
+12 7541.00 0510349 06-04-2023 78355 F
+Total (Rs.) 87306.00
+Verification
+
+I, SAIKAT DUTTA, son / daughter of GOPAL KRISHNA DUTTA working in the capacity of MANAGER (designation) do hereby certify that a sum of Rs. 87306.00 [Rs.
+Eighty Seven Thousand Three Hundred and Six Only (in words)] has been deducted and a sum of Rs. 87306.00 [Rs. Eighty Seven Thousand Three Hundred and Six
+
+Only] has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the
+
+books of account, documents, TDS statements, TDS deposited and other available records.
+
+Place
+
+KOLKATA
+
+Date
+
+16-Jun-2023 (Signature of person responsible for deduction of Tax)
+
+Designation: MANAGER
+
+Full Name:SAIKAT DUTTA
+
+Notes:
+
+1. Part B (Annexure) of the certificate in Form No.16 shall be issued by the employer.
+
+2. If an assessee is employed under one employer during the year, Part 'A' of the certificate in Form No.16 issued for the quarter ending on 31st March of the financial year shall contain the details
+of tax deducted and deposited for all the quarters of the financial year.
+
+3. If an assessee is employed under more than one employer during the year, each of the employers shall issue Part A of the certificate in Form No.16 pertaining to the period for which such
+assessee was employed with each of the employers. Part B (Annexure) of the certificate in Form No. 16 may be issued by each of the employers or the last employer at the option of the assessee.
+4. To update PAN details in Income Tax Department database, apply for "PAN change request’ through NSDL or UTITSL.
+
+Legend used in Form 16
+
+* Status of matching with OLTAS
+
+Legend Description Definition
+
+U Unmatched Deductors have not deposited taxes or have furnished incorrect particulars of tax payment. Final credit will be reflected only when payment
+details in bank match with details of deposit in TDS / TCS statement
+
+P Provisional Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors."P" status will be changed to Final (F) on
+
+ovisto verification of payment details submitted by Pay and Accounts Officer (PAO)
+
+In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details
+
+F Final mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government
+account have been verified by Pay & Accounts Officer (PAO)
+Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the
+
+Oo Overbooked amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or
+makes new payment for excess amount claimed in the statement
+
+Signature Not Verified
+Digitally signed by SAIKAT
+DUTTA |
+Date: 2023.06)16 16:22:52
+IST
+
+Page 2 of 2
+

@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Loan AI{% endblock %}
+
+{% block content %}
+<div class="container mt-4 mb-5">
+    
+    <!-- Page Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold mb-0">
+                <i class="bi bi-speedometer2"></i> Applications Dashboard
+            </h2>
+            <p class="text-muted mb-0">Monitor and manage all loan applications</p>
+        </div>
+        <div>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> New Application
+            </a>
+        </div>
+    </div>
+
+    <!-- Statistics Cards -->
+    <div class="row mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card border-0 shadow-sm stat-card">
+                <div class="card-body text-center">
+                    <i class="bi bi-folder2 text-primary" style="font-size: 2.5rem;"></i>
+                    <h3 class="mt-2 mb-0 fw-bold">{{ stats.total }}</h3>
+                    <small class="text-muted">Total Applications</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card border-0 shadow-sm stat-card">
+                <div class="card-body text-center">
+                    <i class="bi bi-check-circle text-success" style="font-size: 2.5rem;"></i>
+                    <h3 class="mt-2 mb-0 fw-bold text-success">{{ stats.eligible }}</h3>
+                    <small class="text-muted">Eligible</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card border-0 shadow-sm stat-card">
+                <div class="card-body text-center">
+                    <i class="bi bi-exclamation-triangle text-warning" style="font-size: 2.5rem;"></i>
+                    <h3 class="mt-2 mb-0 fw-bold text-warning">{{ stats.not_eligible }}</h3>
+                    <small class="text-muted">Not Eligible</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card border-0 shadow-sm stat-card">
+                <div class="card-body text-center">
+                    <i class="bi bi-percent text-info" style="font-size: 2.5rem;"></i>
+                    <h3 class="mt-2 mb-0 fw-bold text-info">{{ "%.1f"|format(stats.eligible_percentage) }}%</h3>
+                    <small class="text-muted">Success Rate</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Applications Table -->
+    <div class="card border-0 shadow-sm">
+        <div class="card-header bg-white border-bottom">
+            <h5 class="mb-0">
+                <i class="bi bi-table"></i> All Applications
+            </h5>
+        </div>
+        <div class="card-body p-0">
+            {% if applications and applications|length > 0 %}
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width: 15%;">Application ID</th>
+                            <th style="width: 20%;">Applicant Name</th>
+                            <th style="width: 15%;">Date/Time</th>
+                            <th style="width: 12%;">Employment</th>
+                            <th style="width: 13%;">Salary</th>
+                            <th style="width: 10%;">Status</th>
+                            <th style="width: 8%;" class="text-center">Files</th>
+                            <th style="width: 7%;" class="text-center">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for app in applications %}
+                        <tr>
+                            <td>
+                                <code class="small">{{ app.application_id }}</code>
+                            </td>
+                            <td>
+                                <strong>{{ app.applicant_name or 'Unknown' }}</strong>
+                            </td>
+                            <td>
+                                <small>{{ app.timestamp[:10] }}<br>{{ app.timestamp[11:19] }}</small>
+                            </td>
+                            <td>
+                                <span class="badge bg-primary">{{ app.employment_type or 'N/A' }}</span>
+                            </td>
+                            <td>
+                                {% if app.gross_monthly_salary %}
+                                    <small>₹{{ "{:,}".format(app.gross_monthly_salary) }}</small>
+                                {% else %}
+                                    <small class="text-muted">N/A</small>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if app.eligibility == 'Eligible' %}
+                                    <span class="badge bg-success">
+                                        <i class="bi bi-check-circle"></i> Eligible
+                                    </span>
+                                {% else %}
+                                    <span class="badge bg-warning text-dark">
+                                        <i class="bi bi-exclamation-triangle"></i> Not Eligible
+                                    </span>
+                                {% endif %}
+                            </td>
+                            <td class="text-center">
+                                <span class="badge bg-secondary">{{ app.files_uploaded }}</span>
+                            </td>
+                            <td class="text-center">
+                                <div class="btn-group btn-group-sm">
+                                    <a href="{{ url_for('result', app_id=app.application_id) }}" 
+                                       class="btn btn-outline-primary btn-sm" 
+                                       title="View Details">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                    <button type="button" 
+                                            class="btn btn-outline-info btn-sm" 
+                                            onclick="viewJSON('{{ app.application_id }}')"
+                                            title="View JSON">
+                                        <i class="bi bi-code-square"></i>
+                                    </button>
+                                    <form method="POST" 
+                                          action="{{ url_for('delete_application', app_id=app.application_id) }}" 
+                                          style="display: inline;"
+                                          onsubmit="return confirm('Delete this application?');">
+                                        <button type="submit" 
+                                                class="btn btn-outline-danger btn-sm" 
+                                                title="Delete">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <div class="text-center p-5">
+                <i class="bi bi-inbox text-muted" style="font-size: 4rem;"></i>
+                <h5 class="mt-3 text-muted">No Applications Yet</h5>
+                <p class="text-muted">Upload documents to create your first application.</p>
+                <a href="{{ url_for('index') }}" class="btn btn-primary mt-2">
+                    <i class="bi bi-plus-circle"></i> Create Application
+                </a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+</div>
+
+<!-- JSON Viewer Modal -->
+<div class="modal fade" id="jsonModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h5 class="modal-title">
+                    <i class="bi bi-code-square"></i> JSON Analysis Result
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <pre id="jsonContent" class="bg-light p-3 rounded" style="max-height: 500px; overflow-y: auto; font-size: 0.85rem;"></pre>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" onclick="downloadJSON()">
+                    <i class="bi bi-download"></i> Download JSON
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+let currentAppId = null;
+let currentJSON = null;
+
+function viewJSON(appId) {
+    currentAppId = appId;
+    
+    // Fetch JSON from API
+    fetch(`/api/application/${appId}`)
+        .then(response => response.json())
+        .then(data => {
+            currentJSON = data;
+            document.getElementById('jsonContent').textContent = JSON.stringify(data, null, 2);
+            
+            // Show modal
+            const modal = new bootstrap.Modal(document.getElementById('jsonModal'));
+            modal.show();
+        })
+        .catch(error => {
+            alert('Error loading JSON: ' + error);
+        });
+}
+
+function downloadJSON() {
+    if (!currentJSON) return;
+    
+    const dataStr = JSON.stringify(currentJSON, null, 2);
+    const dataBlob = new Blob([dataStr], {type: 'application/json'});
+    const url = URL.createObjectURL(dataBlob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `application_${currentAppId}.json`;
+    link.click();
+    URL.revokeObjectURL(url);
+}
+</script>
+{% endblock %}

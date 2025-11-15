@@ -1,0 +1,31 @@
+{
+  "employment_type": "Salaried",
+  "eligibility": "Not Eligible",
+  "eligibility_reason": "Missing mandatory documents and incomplete forms",
+  "applicant_name": "Umakant Khemchandbhai Shah",
+  "applicant_age": 44,
+  "gross_monthly_salary": 115829,
+  "foir_percentage": null,
+  "aadhar_masked": "XXXX-XXXX-4331",
+  "pan_number": "BFKPS4523J",
+  "pending_documents": [
+    "Latest 6 months bank statement",
+    "Form 16 (Part A and Part B) for the year 2025-26"
+  ],
+  "pending_forms": [
+    "Incomplete Form 16 for 2025-26"
+  ],
+  "probable_queries": [
+    "Discrepancy in employment details across documents",
+    "Incomplete Form 16 for the financial year 2025-26",
+    "Missing latest 6 months bank statement"
+  ],
+  "document_quality_issues": [],
+  "additional_notes": "Applicant's age calculated based on DOB provided in Aadhar (16/01/1981) and current year (2025) indicates the applicant is 44 years old. Gross monthly salary calculated based on salary slips provided for May, June, July, and August 2025. Mandatory documents like the latest 6 months bank statement and complete Form 16 for the year 2025-26 are missing. Incomplete forms and missing mandatory documents lead to ineligibility.",
+  "analysis_metadata": {
+    "model": "gpt-4-turbo-preview",
+    "timestamp": "2025-10-31T15:36:26.659677",
+    "tokens_used": 33741,
+    "extraction_text_length": 88371
+  }
+}

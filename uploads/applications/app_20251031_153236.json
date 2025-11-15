@@ -1,0 +1,33 @@
+{
+  "employment_type": "Salaried",
+  "eligibility": "Not Eligible",
+  "eligibility_reason": "Missing mandatory documents and incomplete forms",
+  "applicant_name": "Umakant Shah",
+  "applicant_age": 44,
+  "gross_monthly_salary": 136743,
+  "foir_percentage": null,
+  "aadhar_masked": "XXXX-XXXX-4331",
+  "pan_number": "BFKPS4523J",
+  "pending_documents": [
+    "Latest 3 months salary slips",
+    "Form 16 (Part A and Part B)"
+  ],
+  "pending_forms": [
+    "Form 16 missing Part B"
+  ],
+  "probable_queries": [
+    "Inconsistency in salary slip amounts and missing salary slips for the latest 3 months",
+    "Incomplete Form 16, missing Part B",
+    "Appointment Letter and Resume/CV not provided despite job experience being less than 3 years"
+  ],
+  "document_quality_issues": [
+    "Unclear scan of PAN card"
+  ],
+  "additional_notes": "Applicant's age calculated based on DOB provided in Aadhar card (16/01/1981). Gross monthly salary calculated based on the provided salary slip for August 2025. Missing mandatory documents and incomplete forms lead to ineligibility.",
+  "analysis_metadata": {
+    "model": "gpt-4-turbo-preview",
+    "timestamp": "2025-10-31T15:33:52.302278",
+    "tokens_used": 28329,
+    "extraction_text_length": 69034
+  }
+}
